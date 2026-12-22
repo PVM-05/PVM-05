@@ -1,0 +1,124 @@
+{
+  "username": "PVM-05",
+  "shortName": "PVM-05",
+  "fullName": "Phạm Văn Minh",
+  "role": "Developer building apps, AI tools & animated videos",
+  "location": "Viet Nam",
+  "avatar": "profile/avatar.jpg",
+  "avatarCrop": {
+    "left": 0.0,
+    "top": 0.0,
+    "width": 0.80,
+    "height": 0.80
+  },
+  "about": [
+    {
+      "message": "building Vietnam-Animated-Kits for YouTube",
+      "date": "2026-12"
+    },
+    {
+      "message": "crafting Vivona with Flutter & Dart",
+      "date": "2026-11"
+    },
+    {
+      "message": "shipped House-Prediction big data pipeline",
+      "date": "2026-10"
+    },
+    {
+      "message": "started coding in C & building on GitHub",
+      "date": "2024-11"
+    }
+  ],
+  "stack": [
+    { "name": "C", "icon": "c" },
+    { "name": "CSS3", "icon": "css" },
+    { "name": "Dart", "icon": "dart" },
+    { "name": "HTML5", "icon": "html5" },
+    { "name": "Python", "icon": "python" },
+    { "name": "JavaScript", "icon": "javascript" },
+    { "name": "Java", "icon": "java" },
+    { "name": "Flutter", "icon": "flutter" },
+    { "name": "Node.js", "icon": "nodedotjs" },
+    { "name": "Firebase", "icon": "firebase" },
+    { "name": "Supabase", "icon": "supabase" },
+    { "name": "MongoDB", "icon": "mongodb" },
+    { "name": "PostgreSQL", "icon": "postgresql" },
+    { "name": "Nginx", "icon": "nginx" },
+    { "name": "PyTorch", "icon": "pytorch" },
+    { "name": "C#", "icon": "csharp" }
+  ],
+  "projects": [
+    {
+      "name": "Vietnam-Animated-Kits",
+      "url": "https://github.com/PVM-05/Vietnam-Animated-Kits",
+      "description": "Automated toolkit and skills for creating animated YouTube videos.",
+      "language": "Python",
+      "tags": ["youtube", "animation", "automation"]
+    },
+    {
+      "name": "Vivona",
+      "url": "https://github.com/PVM-05/Vivona",
+      "description": "Cross-platform mobile application built with Flutter and Dart.",
+      "language": "Dart",
+      "tags": ["flutter", "mobile", "dart"]
+    },
+    {
+      "name": "House-Prediction",
+      "url": "https://github.com/PVM-05/House-Prediction",
+      "description": "Big data analysis, integration, and house price prediction pipeline.",
+      "language": "Python",
+      "tags": ["big-data", "ml", "python"]
+    },
+    {
+      "name": "distributed-chat-app",
+      "url": "https://github.com/PVM-05/distributed-chat-app",
+      "description": "Real-time distributed chat application built for coursework.",
+      "language": "JavaScript",
+      "tags": ["realtime", "distributed", "chat"]
+    }
+  ],
+  "links": [
+    {
+      "label": "GitHub",
+      "handle": "@PVM-05",
+      "url": "https://github.com/PVM-05",
+      "icon": "github"
+    },
+    {
+      "label": "YouTube",
+      "handle": "@SakaiDesu219",
+      "url": "https://www.youtube.com/@SakaiDesu219",
+      "icon": "youtube"
+    },
+    {
+      "label": "LinkedIn",
+      "handle": "in/minh-van",
+      "url": "https://www.linkedin.com/in/minh-văn-a02366366/",
+      "icon": "linkedin"
+    },
+    {
+      "label": "Phone",
+      "handle": "0359137587",
+      "url": "tel:0359137587",
+      "icon": "phone"
+    }
+  ],
+  "colors": {
+    "light": {
+      "card": "#F2F8FB",
+      "border": "#D3E6EF",
+      "text": "#0F2735",
+      "muted": "#557384",
+      "squares": ["#E2EFF5", "#B8DCEB", "#6CB7D8", "#2B8CB8", "#155E82"],
+      "portrait": ["#E2EFF5", "#CBE4EF", "#9ECEE2", "#69B4D4", "#3492BB", "#1D6F96", "#114764"]
+    },
+    "dark": {
+      "card": "#0B151B",
+      "border": "#1B313D",
+      "text": "#ECF5F9",
+      "muted": "#8BA7B6",
+      "squares": ["#12232D", "#1B465D", "#256D91", "#3FA3CC", "#7FD0EB"],
+      "portrait": ["#12232D", "#18394C", "#215674", "#2B79A1", "#3FA3CC", "#67BFDF", "#9EE0F4"]
+    }
+  }
+}

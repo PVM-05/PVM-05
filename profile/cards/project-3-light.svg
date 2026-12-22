@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="630" height="200" viewBox="0 0 630 200" role="img" aria-label="House-Prediction — Big data analysis, integration, and house price prediction pipeline.">
+  <title>House-Prediction — Big data analysis, integration, and house price prediction pipeline.</title>
+  <style>
+@font-face {
+  font-family: 'JBMono';
+  font-style: normal;
+  font-weight: 400;
+  src: url('data:font/woff2;base64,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') format('woff2');
+}
+@font-face {
+  font-family: 'JBMono';
+  font-style: normal;
+  font-weight: 700;
+  src: url('data:font/woff2;base64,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') format('woff2');
+}
+
+    * { box-sizing: border-box; }
+    text { font-family: 'JBMono', ui-monospace, SFMono-Regular, Menlo, monospace; }
+    
+    .card-in { animation: cardPop 12.4s ease-in-out infinite; }
+    .tg { animation: tgIn 12.4s ease-in-out infinite; }
+    @keyframes cardPop {
+      0%, 2% { opacity: 0; transform: translateY(6px); }
+      10%, 84% { opacity: 1; transform: translateY(0); }
+      94%, 100% { opacity: 0; transform: translateY(-4px); }
+    }
+    @keyframes tgIn {
+      0%, 5% { opacity: 0; }
+      14%, 84% { opacity: 1; }
+      94%, 100% { opacity: 0; }
+    }
+  
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after {
+        animation: none !important;
+        transition: none !important;
+      }
+    }
+  </style>
+  <rect x="0.75" y="0.75" width="628.5" height="198.5" rx="18" fill="#F2F8FB" stroke="#D3E6EF" stroke-width="1.5"/>
+  
+    <g class="card-in">
+      <rect x="32" y="28" width="12" height="12" rx="2.5" fill="#2B8CB8"/>
+      <text x="54" y="40" font-size="19" font-weight="700" fill="#0F2735">House-Prediction</text>
+      <circle cx="520" cy="34" r="5" fill="#2B8CB8"/>
+      <text x="532" y="39" font-size="13" fill="#557384">Python</text>
+
+      <line x1="32" y1="58" x2="598" y2="58" stroke="#D3E6EF" stroke-width="1"/>
+
+      <text x="32" y="88" font-size="15" fill="#557384">Big data analysis, integration, and house price</text><text x="32" y="112" font-size="15" fill="#557384">prediction pipeline.</text>
+      
+      <g class="tg" style="animation-delay:0.35s">
+        <rect x="32" y="148" width="89" height="24" rx="6" fill="#E2EFF5" stroke="#D3E6EF" stroke-width="1"/>
+        <text x="76.6" y="164" font-size="11.5" text-anchor="middle" fill="#557384">#big-data</text>
+      </g>
+    
+      <g class="tg" style="animation-delay:0.45s">
+        <rect x="131.2" y="148" width="54" height="24" rx="6" fill="#E2EFF5" stroke="#D3E6EF" stroke-width="1"/>
+        <text x="158.2" y="164" font-size="11.5" text-anchor="middle" fill="#557384">#ml</text>
+      </g>
+    
+      <g class="tg" style="animation-delay:0.55s">
+        <rect x="195.2" y="148" width="72" height="24" rx="6" fill="#E2EFF5" stroke="#D3E6EF" stroke-width="1"/>
+        <text x="231.4" y="164" font-size="11.5" text-anchor="middle" fill="#557384">#python</text>
+      </g>
+    
+    </g>
+  
+</svg>
