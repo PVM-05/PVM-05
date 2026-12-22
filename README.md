@@ -61,18 +61,18 @@
 </p>
 
 <p align="center">
-<a href="https://github.com/PVM-05/House-Prediction">
+<a href="https://github.com/PVM-05/Sakai-Studio">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-3-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="profile/cards/project-3-light.svg">
-  <img alt="House-Prediction: Big data analysis, integration, and house price prediction pipeline." src="profile/cards/project-3-dark.svg" width="49%">
+  <img alt="Sakai-Studio: Creative Python studio project for media and automation workflows." src="profile/cards/project-3-dark.svg" width="49%">
 </picture>
 </a>
-<a href="https://github.com/PVM-05/distributed-chat-app">
+<a href="https://github.com/PVM-05/Smart-Note-App">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-4-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="profile/cards/project-4-light.svg">
-  <img alt="distributed-chat-app: Real-time distributed chat application built for coursework." src="profile/cards/project-4-dark.svg" width="49%">
+  <img alt="Smart-Note-App: Smart note-taking mobile application built with Flutter and Dart." src="profile/cards/project-4-dark.svg" width="49%">
 </picture>
 </a>
 </p>

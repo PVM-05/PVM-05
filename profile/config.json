@@ -63,18 +63,18 @@
       "tags": ["flutter", "mobile", "dart"]
     },
     {
-      "name": "House-Prediction",
-      "url": "https://github.com/PVM-05/House-Prediction",
-      "description": "Big data analysis, integration, and house price prediction pipeline.",
+      "name": "Sakai-Studio",
+      "url": "https://github.com/PVM-05/Sakai-Studio",
+      "description": "Creative Python studio project for media and automation workflows.",
       "language": "Python",
-      "tags": ["big-data", "ml", "python"]
+      "tags": ["python", "studio", "automation"]
     },
     {
-      "name": "distributed-chat-app",
-      "url": "https://github.com/PVM-05/distributed-chat-app",
-      "description": "Real-time distributed chat application built for coursework.",
-      "language": "JavaScript",
-      "tags": ["realtime", "distributed", "chat"]
+      "name": "Smart-Note-App",
+      "url": "https://github.com/PVM-05/Smart-Note-App",
+      "description": "Smart note-taking mobile application built with Flutter and Dart.",
+      "language": "Dart",
+      "tags": ["flutter", "notes", "dart"]
     }
   ],
   "links": [
